@@ -1,0 +1,5 @@
+pyzk
+zk
+gspread
+oauth2client
+pyinstaller 
